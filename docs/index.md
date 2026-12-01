@@ -4,6 +4,8 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [Anthropic's Lattice Cryptanalysis Result Imminent](./26-11-30-anthropic-lattice-cryptanalysis.html) *2026-11-30*
+- [Claude Sabotage Claims and Gemini Neon Evaluations](./26-11-27-claude-sabotage-gemini-neon.html) *2026-11-27*
 - [Claude Sabotage Claims and Gemini Neon Evaluations](./26-11-26-claude-sabotage-gemini-neon.html) *2026-11-27*
 - [OpenAI and Anthropic Clash on VP ≠ VNP Proofs, GPT-6 Advances](./26-11-24-openai-anthropic-vp-vnp-gpt6.html) *2026-11-24*
 - [OpenAI and Gemini 4 Lead Breakthroughs in Math and Model Usage](./26-11-25-openai-gemini4-breakthroughs.html) *2026-11-23*
