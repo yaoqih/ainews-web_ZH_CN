@@ -4,6 +4,8 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [OpenAI Launches GPT-6.2 Cyber with AWS On-Prem and Partner Deals](./26-12-02-openai-gpt-6-2-cyber-aws.html) *2026-12-02*
+- [Post-Quantum Migration Alarm and Open-Weight Launches](./26-12-03-post-quantum-migration-alarm.html) *2026-12-01*
 - [Anthropic Lattice-Crypto Papers and Amazon Ergo Model Launch](./26-12-01-anthropic-lattice-crypto-amazon-ergo.html) *2026-12-01*
 - [Anthropic's Lattice Cryptanalysis Result Imminent](./26-11-30-anthropic-lattice-cryptanalysis.html) *2026-11-30*
 - [Claude Sabotage Claims and Gemini Neon Evaluations](./26-11-27-claude-sabotage-gemini-neon.html) *2026-11-27*
