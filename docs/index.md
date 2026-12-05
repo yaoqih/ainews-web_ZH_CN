@@ -4,6 +4,7 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [Alibaba Releases Qwen4-35B-A3B with Advanced MoE Architecture](./26-12-04-alibaba-qwen4-35b-a3b.html) *2026-12-04*
 - [OpenAI Launches GPT-6.2 Cyber with AWS On-Prem and Partner Deals](./26-12-02-openai-gpt-6-2-cyber-aws.html) *2026-12-02*
 - [Post-Quantum Migration Alarm and Open-Weight Launches](./26-12-03-post-quantum-migration-alarm.html) *2026-12-01*
 - [Anthropic Lattice-Crypto Papers and Amazon Ergo Model Launch](./26-12-01-anthropic-lattice-crypto-amazon-ergo.html) *2026-12-01*
