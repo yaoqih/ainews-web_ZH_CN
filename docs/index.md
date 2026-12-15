@@ -4,6 +4,7 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [OpenAI launches Skydive for real-time voice-driven Mac control](./26-12-14-openai-skydive-launch.html) *2026-12-14*
 - [OpenAI Launches GPT-6.3 Astra with Persistent Reasoning and A/V Capabilities](./26-12-11-openai-gpt-6-3-astra-launch.html) *2026-12-11*
 - [Congress Moves Against Open-Weight AI Models](./26-12-10-congress-open-weight-ai.html) *2026-12-10*
 - [Anthropic Links Misalignment to Pretraining; Multi-Agent Failures Exposed](./26-12-09-anthropic-misalignment-pretraining.html) *2026-12-09*
