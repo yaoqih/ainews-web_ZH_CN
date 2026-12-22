@@ -4,6 +4,7 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Amid Developer Boycott](./26-12-21-anthropic-claude-opus-sonnet-5-6.html) *2026-12-21*
 - [Google DeepMind launches Gemini Helium, OpenAI releases GPT-Live-1.2](./26-12-18-gemini-helium-gpt-live-1-2.html) *2026-12-18*
 - [Mistral 5 NemoChonks and Multimodal Models Launch](./26-12-17-mistral-5-nemochonks-launch.html) *2026-12-17*
 - [Google Gemini Titanium leads frontier AI launches](./26-12-16-google-gemini-titanium.html) *2026-12-16*
