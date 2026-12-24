@@ -4,6 +4,7 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [METR Audit Reveals Anthropic Agent Oversight Challenges](./26-12-23-metr-anthropic-audit.html) *2026-12-23*
 - [Anthropic METR Audit Reveals Internal Agent Risks](./26-12-22-anthropic-metr-audit.html) *2026-12-22*
 - [Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Amid Developer Boycott](./26-12-21-anthropic-claude-opus-sonnet-5-6.html) *2026-12-21*
 - [Google DeepMind launches Gemini Helium, OpenAI releases GPT-Live-1.2](./26-12-18-gemini-helium-gpt-live-1-2.html) *2026-12-18*
