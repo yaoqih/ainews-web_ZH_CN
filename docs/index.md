@@ -4,6 +4,8 @@ title: AI News 中文同步版
 description: 自动同步自 smol-ai/ainews-web-2025，由 AI 并行翻译。
 ---
 
+- [SpaceXSI launches Grok 5 beta with 1.8T parameters](./26-12-31-spacexsi-grok-5-beta.html) *2026-12-31*
+- [Anthropic Faces Privacy Backlash and ZDR Rollback](./26-12-30-anthropic-privacy-zdr.html) *2026-12-30*
 - [Anthropic Privacy Backlash and Model Changes](./26-12-30-anthropic-privacy-backlash.html) *2026-12-30*
 - [Google DeepMind Breach and Anthropic Fingerprinting Controversy](./26-12-29-google-deepmind-breach-anthropic-fingerprinting.html) *2026-12-29*
 - [OpenAI Claims BSD Conjecture Proof; Frontier AI Model Releases](./26-12-28-openai-bsd-frontier-releases.html) *2026-12-28*
